@@ -16,7 +16,7 @@ When I’m not coding, I enjoy reading a good book, which helps me see the world
 
 *“The only limit to our realization of tomorrow is our doubts of today.” – Franklin D. Roosevelt*
 
-<div align="center"><h2>🏆 GitHub Stats</h2></div>
+<h2>🏆 GitHub Stats</h2>
 
 <div align="center">
   <img
@@ -31,9 +31,9 @@ When I’m not coding, I enjoy reading a good book, which helps me see the world
   />
 </div>
 
-## <div align="center">🛠️ - TechStack </div>
+## 🛠️ - TechStack 
 
-<div align="center"><p>Here are some of the technologies I'm working with:</p>
+<p>Here are some of the technologies I'm working with:</p>
 
 ## **Front End**
 
@@ -75,12 +75,12 @@ When I’m not coding, I enjoy reading a good book, which helps me see the world
   <a href="https://www.mysql.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"></a>
   <a href="https://www.postgresql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"></a>
 </div>
-</div>
-## <div align="center">⚙ **Featured Projects**</div>
+
+## ⚙ **Featured Projects**  
 - [**Plêiades Library**](https://github.com/NatanFBagatoli/BibliotecaDePleiades) → HTML, CSS, JavaScript.
 - [**Portfolio Website**](https://github.com/NatanFBagatoli/Personal-Portfolio) → HTML, CSS, JavaScript.
 - [**E-commerce Website**](https://github.com/NatanFBagatoli/Website-Ecommerce-Pizzaria) → React, TypeScript, Tailwind, Vite.  
 - [**Auth System**](https://github.com/NatanFBagatoli/AuthSystem) → React, JavaScript, Tailwind, Vite.
 - [**Star:Fall App**](https://github.com/NatanFBagatoli/StarFallApp) → Flutter, Dart, C++.
 
-<div align="center"><img src="image2.jpg" alt="Wallpaper leon" width="600"/></div>
+<img src="image2.jpg" alt="Wallpaper leon" width="600"/>
