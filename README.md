@@ -77,10 +77,11 @@ When I’m not coding, I enjoy reading a good book, which helps me see the world
 </div>
 </div>
 ## <div align="center">⚙ **Featured Projects**</div>
+<div align="center">
 - [**Plêiades Library**](https://github.com/NatanFBagatoli/BibliotecaDePleiades) → HTML, CSS, JavaScript.
 - [**Portfolio Website**](https://github.com/NatanFBagatoli/Personal-Portfolio) → HTML, CSS, JavaScript.
 - [**E-commerce Website**](https://github.com/NatanFBagatoli/Website-Ecommerce-Pizzaria) → React, TypeScript, Tailwind, Vite.  
 - [**Auth System**](https://github.com/NatanFBagatoli/AuthSystem) → React, JavaScript, Tailwind, Vite.
 - [**Star:Fall App**](https://github.com/NatanFBagatoli/StarFallApp) → Flutter, Dart, C++.
-
+</div>
 <div align="center"><img src="image2.jpg" alt="Wallpaper leon" width="600"/></div>
